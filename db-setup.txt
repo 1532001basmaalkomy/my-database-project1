@@ -1,0 +1,13 @@
+SQL vs NoSQL Comparison
+
+SQL:
+- Structured data
+- Uses tables
+- Uses fixed schema
+- Examples: MySQL, PostgreSQL
+
+NoSQL:
+- Unstructured or semi-structured data
+- Uses collections or documents
+- Flexible schema
+- Examples: MongoDB, Cassandra
